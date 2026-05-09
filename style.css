@@ -1,0 +1,52 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.button {
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.botao-dinamico {
+    background-color: #4CAF50;
+    color: white;
+    transform: scale(1.1);
+    transition: transform 0.2s;
+}
+
+body {
+    transition: background-color 300ms ease, color 300ms ease;
+    justify-content: center;
+    align-items: center;
+}
+
+body.dark-mode {
+    background-color: #000;
+    color: #fff;
+}
+div{
+width: 100px;
+height: 100px;
+background-color: red;
+
+}
+
+.ocultarElemento {
+    display: none;
+
+}
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    width: 100dvw;
+    justify-content: center;
+    align-items: center;
+    transition: 5000ms ease;
+}
